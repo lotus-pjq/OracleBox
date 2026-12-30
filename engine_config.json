@@ -1,0 +1,8 @@
+{
+  "executable": "auto",
+  "model": "data/weights.bin",
+  "tt_mb": 128,
+  "nodes": 300000,
+  "nn_cache_entries": 262144,
+  "ponder": true
+}
